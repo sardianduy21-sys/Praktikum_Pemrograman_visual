@@ -1,0 +1,22 @@
+
+
+Version:	3.50
+CmdLine:	C:\Users\pclab\Documents\NetBeansProjects\Login&SignUp\dist\Login.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\pclab\Documents\NetBeansProjects\Login&SignUp\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.008.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Android\Android Studio\jre
+Substitute:	PATH = C:\Program Files (x86)\Common Files\Intel\Shared Files\cpp\bin\Intel64;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\pclab\OneDrive\Dokumen\pemrograman mobile\materi pemrograman mobile\SDK\flutter\bin;C:\Users\pclab\OneDrive\Dokumen\pemrograman mobile\materi pemrograman mobile\SDK\Android;C:\flutter\bin;C:\Program Files\Google\Chrome\Application;C:\Program Files\Git\cmd;C:\gradle-8.5\bin;C:\androidpengajar;C:\Program Files\Android\Android Studio\jre;C:\Program Files\GitHub CLI\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\dotnet\;C:\Users\pclab\AppData\Local\Microsoft\WindowsApps;C:\Users\pclab\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\pclab\OneDrive\Dokumen\pemrograman mobile\materi pemrograman mobile\SDK\flutter\bin;C:\Users\pclab\OneDrive\Dokumen\pemrograman mobile\materi pemrograman mobile\SDK\Android;C:\Program Files\Google\Chrome\Application;C:\Program Files\Java\jdk-17\bin;C:\flutter\bin;C:\Windows\System32;C:\gradle-8.5\bin;C:\Users\pclab\AppData\Roaming\npm;C:\Users\pclab\AppData\Roaming\Composer\vendor\bin;C:\Program Files (x86)\Jar2Exe Wizard\;C:\Program Files\Android\Android Studio\jre\bin
+JRE paths:	C:\Program Files\Android\Android Studio\jre;C:\Program Files (x86)\Common Files\Intel\Shared Files\cpp\bin\Intel64;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\pclab\OneDrive\Dokumen\pemrograman mobile\materi pemrograman mobile\SDK\flutter\bin;C:\Users\pclab\OneDrive\Dokumen\pemrograman mobile\materi pemrograman mobile\SDK\Android;C:\flutter\bin;C:\Program Files\Google\Chrome\Application;C:\Program Files\Git\cmd;C:\gradle-8.5\bin;C:\androidpengajar;C:\Program Files\Android\Android Studio\jre;C:\Program Files\GitHub CLI\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\dotnet\;C:\Users\pclab\AppData\Local\Microsoft\WindowsApps;C:\Users\pclab\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\pclab\OneDrive\Dokumen\pemrograman mobile\materi pemrograman mobile\SDK\flutter\bin;C:\Users\pclab\OneDrive\Dokumen\pemrograman mobile\materi pemrograman mobile\SDK\Android;C:\Program Files\Google\Chrome\Application;C:\Program Files\Java\jdk-17\bin;C:\flutter\bin;C:\Windows\System32;C:\gradle-8.5\bin;C:\Users\pclab\AppData\Roaming\npm;C:\Users\pclab\AppData\Roaming\Composer\vendor\bin;C:\Program Files (x86)\Jar2Exe Wizard\;C:\Program Files\Android\Android Studio\jre\bin
+Check launcher:	C:\Program Files\Android\Android Studio\jre\bin\javaw.exe (OK)
+Version string: 1.021.000_005 / 64-Bit (OK)
+Main class:	login.signup.SignUp
+Add classpath:	lib\sqlite-jdbc-3.7.2.jar
+Launcher:	C:\Program Files\Android\Android Studio\jre\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\pclab\Documents\NetBeansProjects\Login&SignUp\dist\Login.exe;lib\sqlite-jdbc-3.7.2.jar" login.signup.SignUp
+Args length:	128/32768 chars
+Exit code:	0
